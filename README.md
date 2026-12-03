@@ -48,7 +48,7 @@ Total deals tracked: **42**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-11-17 | FXIFY: Black Friday 35% Off | 35% off | 2026-12-09 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) |
-| 2026-11-02 | FXIFY: 25% off plus two free add-ons in November | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/) |
+| 2026-11-02 | FXIFY: 25% off plus two free add-ons in November | 25% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/) |
 | 2026-10-22 | FXIFY: 35% Off All Other Programs - Halloween | 35% off | 2026-11-02 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-other-programs-halloween/) |
 | 2026-10-22 | FXIFY: 40% Off Instant Funding This Halloween | 40% off | 2026-11-02 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-40-off-instant-funding-halloween/) |
 | 2026-10-15 | FXIFY: 40% Off Instant Funding Upfront Fees | 40% off | 2026-11-02 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-40-off-instant-funding/) |
