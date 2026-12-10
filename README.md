@@ -1,11 +1,11 @@
 # FXIFY Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "All Programs at 35% Off, Static Included".
+As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "FXIFY: 30% Off Programs This Christmas".
 
 - Code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-06
+- Last deal published: 2026-12-10
 - Trustpilot: [4.3/5 (6811 reviews)](https://www.trustpilot.com/review/fxify.com)
 - GitHub repository: [FXIFY Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fxify-deals)
 - Activate: [Activate FXIFY Discount Code](https://propfirmdiscount.com/go/fxify)
@@ -13,14 +13,15 @@ As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FXIFY API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FXIFY deal: All Programs at 35% Off, Static Included
+## Latest FXIFY deal: FXIFY: 30% Off Programs This Christmas
 
-- Published: 2026-12-06
-- Offer ends: 2026-12-09
-- Offer: 35% off
-- Scope: All Programs, One Step Static
+- Published: 2026-12-10
+- Offer ends: 2026-12-27
+- Offer: 30% off
+- Event: Christmas
+- Scope: All Programs - Instant Funding Lite Excluded
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FXIFY Deal Page](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/)
+- Deal page: [FXIFY Deal Page](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/)
 
 ## FXIFY Discount Code & Deals History FAQ
 
@@ -34,20 +35,21 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FXIFY deal?**
 
-**All Programs at 35% Off, Static Included** — published 2026-12-06. Offer ends: 2026-12-09. The offer is 35% off.
+**FXIFY: 30% Off Programs This Christmas** — published 2026-12-10. Offer ends: 2026-12-27. The offer is 30% off.
 
 ---
 
 ## FXIFY Deals History
 
-Total deals tracked: **43**
+Total deals tracked: **44**
 
-### 2026 (27 deals)
+### 2026 (28 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-06 | FXIFY: All Programs at 35% Off, Static Included | 35% off | 2026-12-09 | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) |
-| 2026-11-17 | FXIFY: Black Friday 35% Off | 35% off | 2026-12-09 23:59 | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) |
+| 2026-12-10 | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
+| 2026-12-06 | FXIFY: All Programs at 35% Off, Static Included | 35% off | 2026-12-09 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) |
+| 2026-11-17 | FXIFY: Black Friday 35% Off | 35% off | 2026-12-09 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) |
 | 2026-11-02 | FXIFY: 25% off plus two free add-ons in November | 25% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-25-off-plus-free-addons-november/) |
 | 2026-10-22 | FXIFY: 35% Off All Other Programs - Halloween | 35% off | 2026-11-02 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-other-programs-halloween/) |
 | 2026-10-22 | FXIFY: 40% Off Instant Funding This Halloween | 40% off | 2026-11-02 00:00 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-40-off-instant-funding-halloween/) |

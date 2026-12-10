@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13782,
+    "title": "FXIFY: 30% Off Programs This Christmas",
+    "offer_type": "coupon",
+    "discount_value": "30%",
+    "scope": [
+      "All Programs - Instant Funding Lite Excluded"
+    ],
+    "date_published": "2026-12-10",
+    "date_exp": "2026-12-27",
+    "event": "Christmas",
+    "last_verified": "2026-12-10",
+    "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/",
+    "prop_firm": "FXIFY",
+    "prop_firm_slug": "fxify",
+    "standing_code": "FXIFY2WRIVW",
+    "standing_discount": "10%",
+    "activation_link": "https://propfirmdiscount.com/go/fxify",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/fxify/"
+  },
+  {
     "deal_id": 13625,
     "title": "All Programs at 35% Off, Static Included",
     "offer_type": "coupon",
@@ -8,7 +28,7 @@
       "All Programs, One Step Static"
     ],
     "date_published": "2026-12-06",
-    "date_exp": "2026-12-09",
+    "date_exp": "2026-12-09 (ended)",
     "event": null,
     "last_verified": "2026-12-06",
     "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/",
@@ -28,7 +48,7 @@
       "All Programs (Excl. Instant Funding Lite)"
     ],
     "date_published": "2026-11-17",
-    "date_exp": "2026-12-09 23:59",
+    "date_exp": "2026-12-09 23:59 (ended)",
     "event": "Black Friday",
     "last_verified": "2026-11-17",
     "post_url": "https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/",
