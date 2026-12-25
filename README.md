@@ -20,7 +20,7 @@ As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF
 ## Latest FXIFY deal: Giveaway: 3 x $25K Challenge Accounts
 
 - Published: 2026-12-21
-- Offer ends: 2026-12-24
+- Offer ends: 2026-12-24 (ended)
 - Offer: 3 x $25K
 - Event: Christmas
 - Scope: Instagram Exclusive Entry, Winners Announced 24 December 2026 At 9:00 Am Gmt
@@ -39,7 +39,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FXIFY deal?**
 
-**Giveaway: 3 x $25K Challenge Accounts** — published 2026-12-21. Offer ends: 2026-12-24. The offer is 3 x $25K.
+**Giveaway: 3 x $25K Challenge Accounts** — published 2026-12-21. Offer ends: 2026-12-24 (ended). The offer is 3 x $25K.
 
 ---
 
@@ -51,7 +51,7 @@ Total deals tracked: **46**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-21 | FXIFY: Giveaway: 3 x $25K Challenge Accounts | 3 x $25K | 2026-12-24 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) |
+| 2026-12-21 | FXIFY: Giveaway: 3 x $25K Challenge Accounts | 3 x $25K | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) |
 | 2026-12-18 | FXIFY: Pass Now, Pay Later From $5 | From $5 Start | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) |
 | 2026-12-10 | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
 | 2026-12-06 | FXIFY: All Programs at 35% Off, Static Included | 35% off | 2026-12-09 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) |
