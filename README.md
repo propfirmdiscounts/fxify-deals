@@ -52,7 +52,7 @@ Total deals tracked: **46**
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
 | 2026-12-21 | FXIFY: Giveaway: 3 x $25K Challenge Accounts | 3 x $25K | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) |
-| 2026-12-18 | FXIFY: Pass Now, Pay Later From $5 | From $5 Start | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) |
+| 2026-12-18 | FXIFY: Pass Now, Pay Later From $5 | From $5 Start | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) |
 | 2026-12-10 | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
 | 2026-12-06 | FXIFY: All Programs at 35% Off, Static Included | 35% off | 2026-12-09 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-35-off-all-programs-one-step-static/) |
 | 2026-11-17 | FXIFY: Black Friday 35% Off | 35% off | 2026-12-09 23:59 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-black-friday-35-off-all-programs/) |
