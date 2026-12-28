@@ -1,6 +1,6 @@
 # FXIFY Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "Giveaway: 3 x $25K Challenge Accounts".
+As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "27% Off All Programs With Free Add-Ons".
 
 > FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.
 >
@@ -9,23 +9,23 @@ As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF
 - Code: FXIFY2WRIVW
 - Discount: 10% off (headline discount of the code; individual challenge plans on the firm page may list different percentages)
 - Valid: Standing code — no published expiry date
-- Last deal published: 2026-12-21
-- Trustpilot: [4.3/5 (6899 reviews)](https://www.trustpilot.com/review/fxify.com)
+- Last deal published: 2026-12-28
+- Trustpilot: [4.3/5 (6917 reviews)](https://www.trustpilot.com/review/fxify.com)
 - GitHub repository: [FXIFY Discount Code & Deals History Repository](https://github.com/propfirmdiscounts/fxify-deals)
 - Activate: [Activate FXIFY Discount Code](https://propfirmdiscount.com/go/fxify)
 - Firm page: [FXIFY Page on PropFirmDiscount](https://propfirmdiscount.com/prop-firm/fxify/)
 - Full dataset: [All Prop Firm Discount Codes Dataset](https://github.com/propfirmdiscounts/prop-firm-discount-codes)
 - Code record: [FXIFY API Record](https://propfirmdiscount.com/api/prop-firm-codes/)
 
-## Latest FXIFY deal: Giveaway: 3 x $25K Challenge Accounts
+## Latest FXIFY deal: 27% Off All Programs With Free Add-Ons
 
-- Published: 2026-12-21
-- Offer ends: 2026-12-24 (ended)
-- Offer: 3 x $25K
-- Event: Christmas
-- Scope: Instagram Exclusive Entry, Winners Announced 24 December 2026 At 9:00 Am Gmt
+- Published: 2026-12-28
+- Offer ends: 2027-01-10
+- Offer: 27% off
+- Event: New Year's Eve
+- Scope: All Programs, 90% Performance Split, Biweekly Payouts, 50:1 Leverage, Performance Protect; Excludes Instant Funding Lite And 1-Step Paylater
 - Code: this deal carries its own limited-time campaign code, shown on the deal page below
-- Deal page: [FXIFY Deal Page](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/)
+- Deal page: [FXIFY Deal Page](https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/)
 
 ## FXIFY Discount Code & Deals History FAQ
 
@@ -39,18 +39,19 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current FXIFY deal?**
 
-**Giveaway: 3 x $25K Challenge Accounts** — published 2026-12-21. Offer ends: 2026-12-24 (ended). The offer is 3 x $25K.
+**27% Off All Programs With Free Add-Ons** — published 2026-12-28. Offer ends: 2027-01-10. The offer is 27% off.
 
 ---
 
 ## FXIFY Deals History
 
-Total deals tracked: **46**
+Total deals tracked: **47**
 
-### 2026 (30 deals)
+### 2026 (31 deals)
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
+| 2026-12-28 | FXIFY: 27% Off All Programs With Free Add-Ons | 27% off | 2027-01-10 | New Year's Eve | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-27-off-all-programs-free-add-ons/) |
 | 2026-12-21 | FXIFY: Giveaway: 3 x $25K Challenge Accounts | 3 x $25K | 2026-12-24 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-giveaway-3-winners-25k-accounts/) |
 | 2026-12-18 | FXIFY: Pass Now, Pay Later From $5 | From $5 Start | Ended | — | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-pass-now-pay-later-from-5/) |
 | 2026-12-10 | FXIFY: 30% Off Programs This Christmas | 30% off | 2026-12-27 (ended) | Christmas | [View Deal](https://propfirmdiscount.com/deals/fxify/fxify-christmas-30-off-all-programs/) |
