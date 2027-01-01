@@ -1,6 +1,6 @@
 # FXIFY Discount Code, Deals History & Dataset
 
-As of December 2026, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "27% Off All Programs With Free Add-Ons".
+As of January 2027, the verified FXIFY discount code is FXIFY2WRIVW — 10% OFF, which can be applied on the checkout page anytime. The newest is "27% Off All Programs With Free Add-Ons".
 
 > FXIFY offers more routes than most firms, and this profile holds them in one reference: company information, contact details and trader reviews, plus regular fees by market, account type and size. One Phase, Two Phase and Three Phase evaluations sit with Lightning, Instant Funding, Crypto routes and Pass Now, Pay Later, each carrying profit target, drawdown, consistency and payout rules. Current deals and discount codes are listed on the separate FXIFY deals page.
 >
